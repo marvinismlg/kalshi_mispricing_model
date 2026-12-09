@@ -16,8 +16,6 @@ The hard part is proving that my model has found something useful. Disagreeing w
 
 ## Current Stage
 
-## Current Stage
-
 **Building the dataset before training the models.**
 
 - Built a pipeline to collect Kalshi contracts, daily prices, and economic data.
