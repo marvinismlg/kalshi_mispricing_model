@@ -4,15 +4,15 @@
 
 ## What It Does
 
-The project combines macroeconomic indicators with Kalshi market data to prepare datasets for estimating event probabilities. The eventual goal is to compare model estimates with market-implied probabilities and flag potential pricing discrepancies.
+I’m building this project to explore a simple question: **does the economic data tell a different story than the prices on Kalshi?**
 
-The Python pipeline connects **4 data sources**: Kalshi, FRED, EIA, and Yahoo Finance, covering **7 event categories**, including inflation, interest rates, gasoline prices, and volatility.
+It pulls data from Kalshi, FRED, EIA, and Yahoo Finance across 7 event categories, including inflation, interest rates, and gasoline prices. Right now, I’m organizing that data into a usable dataset. Eventually, I want to estimate how likely an event is to happen and compare that estimate with what traders are paying.
 
 ## The Problem
 
-A difference between a model estimate and a market price does not automatically indicate a trading opportunity. The challenge is determining whether that difference reflects useful predictive information, model error, or trading costs.
+On Kalshi, people put money behind predictions about real events. I want to investigate when those predictions might overlook something in the economic data.
 
-Reliable analysis also requires aligning economic releases with market observations without using information unavailable at the time.
+The hard part is proving that my model has found something useful. Disagreeing with the market could just mean my model is wrong. I’ll need to test it on events it hasn’t seen, using only information available before the outcome was known.
 
 ## Current Stage
 
