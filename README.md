@@ -6,7 +6,7 @@
 
 I’m building this project to explore a simple question: **does the economic data tell a different story than the prices on Kalshi?**
 
-It pulls data from Kalshi, FRED, EIA, and Yahoo Finance across 7 event categories, including inflation, interest rates, and gasoline prices. Right now, I’m organizing that data into a usable dataset. Eventually, I want to estimate how likely an event is to happen and compare that estimate with what traders are paying.
+The project pulls data from Kalshi, FRED, EIA, and Yahoo Finance across 7 event categories, including inflation, interest rates, and gasoline prices. Right now, I’m organizing that data into a usable dataset. Eventually, I want to estimate how likely an event is to happen and compare that estimate with what traders are paying.
 
 ## The Problem
 
