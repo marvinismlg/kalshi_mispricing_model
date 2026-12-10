@@ -19,10 +19,10 @@ The hard part is proving that my model has found something useful. Disagreeing w
 **Building the dataset before training the models.**
 
 - Built a pipeline to collect Kalshi contracts, daily prices, and economic data.
-- Created a daily calendar for each contract to line up the different sources.
+- Created a master calendar csv file for each contract to line up the different sources.
 - Working on forward-filling missing values using the latest information available on each date.
 - Pivoting the data so each row represents one contract on one day, with separate columns for each economic indicator.
-- Checking missing values and expanding historical coverage.
+- Checking missing values and expanding historical coverage in order to access more training data.
 - Model training and backtesting are still ahead.
 
 ## Next Steps
@@ -30,9 +30,9 @@ The hard part is proving that my model has found something useful. Disagreeing w
 After taking econometrics and higher-level statistics courses, I plan to:
 
 - Use logistic regression to estimate how likely each event is to happen.
-- Explore Bayesian inference and Monte Carlo simulation to create additional features.
-- Compare neural networks with simpler models to see whether they improve the results.
-- Test predictions on later events the models haven’t seen.
+- Integrate Bayesian inference and Monte Carlo simulation to create additional features.
+- Compare neural networks with simpler models (XG Boost) to see whether they improve the results.
+- Test predictions on later events the models haven’t seen, using Monte Carlo to simulate future economic conditions.
 - Check whether any apparent trading opportunities hold up after fees, bid–ask spreads, and limited liquidity.
 
 The goal is to build a defensible research process and determine whether the models add information beyond market prices.
